@@ -78,3 +78,113 @@ body {
   border: none !important;
   font-family: 'Courier New', Courier, monospace;
 }
+
+/* Large personal portrait */
+.hero-photo-area {
+    position: relative;
+    min-height: 460px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-photo-frame {
+    position: relative;
+    width: 320px;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 22px;
+    border: 1px solid rgba(217, 232, 169, .35);
+    background: #263a35;
+    box-shadow: 0 25px 65px rgba(0, 0, 0, .35);
+}
+
+.hero-photo {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-photo-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 22px 18px;
+    color: white;
+    background: linear-gradient(
+        transparent,
+        rgba(15, 25, 22, .92)
+    );
+}
+
+.hero-photo-caption strong,
+.hero-photo-caption small {
+    display: block;
+}
+
+.hero-photo-caption strong {
+    font-size: 16px;
+}
+
+.hero-photo-caption small {
+    margin-top: 3px;
+    color: #c1ccc4;
+    font-size: 11px;
+}
+
+.photo-status {
+    width: 9px;
+    height: 9px;
+    flex: none;
+    border-radius: 50%;
+    background: #d9e8a9;
+}
+
+.photo-decoration {
+    position: absolute;
+    right: 0;
+    bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #91a198;
+    font-family: monospace;
+    font-size: 9px;
+    letter-spacing: .12em;
+}
+
+.photo-decoration span:first-child {
+    color: #d9e8a9;
+    font-size: 25px;
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+    .hero-photo-area {
+        min-height: auto;
+        padding: 25px 0 35px;
+    }
+
+    .hero-photo-frame {
+        width: min(78vw, 320px);
+        height: 390px;
+    }
+
+    .photo-decoration {
+        right: 0;
+        bottom: 5px;
+    }
+}
+
+@media (max-width: 470px) {
+    .hero-photo-frame {
+        width: min(82vw, 300px);
+        height: 360px;
+    }
+}
