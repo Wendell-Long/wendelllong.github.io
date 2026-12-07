@@ -1,96 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="nl">
-    <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project Details - Collectables</title>
-    
-    <!-- Bootstrap 5.3.3 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Aangepaste styling -->
-    <link href="css/style.css" rel="stylesheet">
-    </head>
-    <body class="bg-light d-flex flex-column min-vh-100">
-
-    <!-- Navigatiebalk -->
-    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar shadow-sm sticky-top">
-        <div class="container">
-        <a href="index.html" class="navbar-brand"><b>Portfolio Wendell</b></a>
-        <a href="index.html" class="btn btn-sm btn-light fw-bold text-dark rounded-pill px-3">← Terug naar Home</a>
-        </div>
-    </nav>
-
-    <!-- Hoofdinhoud -->
-    <main class="flex-grow-1 container py-5">
-        <div class="row justify-content-center">
-        <div class="col-lg-9">
-            
-            <!-- Projectkaart -->
-            <div class="p-5 custom-card mb-4 shadow-sm">
-            
-            <!-- 1. Naam van het project -->
-            <h1 class="fw-bold mb-2">Collectables</h1>
-            <p class="text-muted italic">Geavanceerd verzamelplatform met complexe relationele databases</p>
-            <hr class="my-4" style="border-color: #eeeae1;">
-
-            <!-- Projectafbeelding -->
-            <div class="text-center p-3 my-4 bg-light rounded-3 border">
-                <img src="image/collectable.png" class="img-fluid rounded" alt="Screenshot van Collectables Platform" style="max-height: 400px;">
-            </div>
-
-            <!-- 2. Welke talen heb je gebruikt -->
-            <div class="mb-4">
-                <h3 class="h5 fw-bold mb-2">Gebruikte Technologieën & Vaardigheden:</h3>
-                <div class="d-flex gap-2 flex-wrap">
-                <span class="custom-badge">PHP 8</span>
-                <span class="custom-badge">MySQL (Relational DB)</span>
-                <span class="custom-badge">Advanced Form Validation</span>
-                <span class="custom-badge">Data Security (Bcrypt/PDO)</span>
-                <span class="custom-badge">Scrum Sprints</span>
-                </div>
-            </div>
-
-            <!-- 3. Beschrijving van het project -->
-            <div class="mb-5">
-                <h3 class="h5 fw-bold mb-3">Projectomschrijving:</h3>
-                <p class="text-secondary text-justify mb-3">
-                <strong>Collectables</strong> is een uitgebreid online platform waar gebruikers hun persoonlijke verzamelingen, variërend van retro games tot vinyl platen, kunnen aanmaken, beheren en delen. Dit project is ontwikkeld in sprints volgens de Scrum-methode en richt zich sterk op complexe relationele database-interacties en geavanceerd backend-beheer.
-                </p>
-                
-                <h4 class="h6 fw-bold mb-2 text-dark">Database Architectuur & Veiligheid:</h4>
-                <p class="text-secondary text-justify mb-3">
-                De kern van de applicatie bestaat uit een MySQL-database met drie gerelateerde tabellen: users, collections en items. Met behulp van PHP en PDO (Prepared Statements) worden alle CRUD-operaties (Create, Read, Update, Delete) veilig uitgevoerd om SQL-injecties te voorkomen. Daarnaast is er een robuust authenticatiesysteem gebouwd dat wachtwoorden veilig hasht met <code>password_hash()</code> en verifieert via <code>password_verify()</code>. Sessiebeheer garandeert dat gebruikers uitsluitend hun eigen verzamelingen kunnen bewerken of verwijderen, terwijl <code>htmlspecialchars()</code> structureel wordt toegepast om XSS-aanvallen tegen te gaan.
-                </p>
-
-                <h4 class="h6 fw-bold mb-2 text-dark">Geavanceerde Form Validatie:</h4>
-                <p class="text-secondary text-justify">
-                Een belangrijk onderdeel van de backend-logica is de uitgebreide form validatie. Deze server-side validatie controleert nauwkeurig gebruikersinvoer (zoals verplichte velden en maximale karakterlengtes), toont duidelijke foutmeldingen bij onjuistheden en behoudt slim eerder ingevulde gegevens via de <code>$_POST</code> array, wat de gebruikerservaring aanzienlijk verbetert bij het corrigeren van invoerfouten.
-                </p>
-            </div>
-
-            <!-- 4. Link naar het project -->
-            <div class="border-top pt-4 d-flex justify-content-between align-items-center flex-wrap gap-2">
-                <div>
-                <p class="small text-muted mb-0">Bekijk de werking van de live applicatie:</p>
-                </div>
-                <!-- Link naar de live versie -->
-                <a href="https://github.com/ROCMondriaanTIN/sd25-project-p04-collectables-kat.git" target="_blank" class="btn btn-custom px-4 py-2">Bekijk Live op GitHub Pages →</a>
-            </div>
-
-            </div>
-
-        </div>
-        </div>
-    </main>
-
-    <!-- Footer -->
-    <footer class="text-center py-3 custom-footer small mt-auto">
-        <div class="container">
-        <p class="mb-0">&copy; 2026 Wendell Long. Alle rechten voorbehouden. ROC Mondriaan.</p>
-        </div>
-    </footer>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    </body>
-</html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Een verzamelplatform met relationele data, gebruikersaccounts en CRUD-functionaliteiten."><meta name="theme-color" content="#fbf9f6">
+<title>Collectables | Wendell Long</title><link rel="stylesheet" href="css/style.css">
+</head><body><header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><span class="brand-mark">WL</span><span>Wendell Long</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<nav class="nav-links" id="primary-nav" aria-label="Hoofdnavigatie">
+<a href="index.html#over-mij">Over mij</a><a href="index.html#projecten">Projecten</a><a href="index.html#ontwikkeling">Wat ik leer</a><a href="index.html#stage">Stage</a><a href="index.html#contact">Contact</a>
+</nav></div></header><main><section class="detail-hero"><div class="container"><div class="breadcrumb"><a href="index.html#projecten">Projecten</a> / Collectables</div><span class="eyebrow">Schoolproject · PHP en MySQL</span><h1 class="detail-title">Collectables</h1><p class="detail-subtitle">Een verzamelplatform met relationele data, gebruikersaccounts en CRUD-functionaliteiten.</p><img class="detail-cover" src="image/collectables.webp" alt="Illustratie van het Collectables-platform"></div></section>
+<div class="container detail-layout"><article class="detail-main"><h2>Projectomschrijving</h2><p>Collectables is een online platform waarop gebruikers hun persoonlijke verzamelingen kunnen aanmaken en beheren. Het project was voor mij een manier om verder te oefenen met PHP, relationele databases en de verwerking van gebruikersinvoer.</p><h2>Database en CRUD</h2><p>De applicatie gebruikt een MySQL-database met de tabellen <code>users</code>, <code>collections</code> en <code>items</code>. Met PHP en PDO worden gegevens aangemaakt, opgevraagd, aangepast en verwijderd. De tabellen zijn aan elkaar gerelateerd, zodat verzamelingen en items aan de juiste gebruiker gekoppeld kunnen worden.</p><h2>Veilig omgaan met gegevens</h2><p>Voor databasebewerkingen zijn prepared statements gebruikt. Wachtwoorden worden gehasht met <code>password_hash()</code> en gecontroleerd met <code>password_verify()</code>. Sessies en toegangscontroles zorgen ervoor dat gebruikers alleen hun eigen gegevens kunnen beheren. Ook wordt gebruikersinvoer bij het tonen van HTML-uitvoer gefilterd met <code>htmlspecialchars()</code>.</p><h2>Formulieren en validatie</h2><p>Een ander onderdeel was server-side formuliervalidatie. Daarbij worden verplichte velden en maximale lengtes gecontroleerd. Bij fouten krijgt de gebruiker feedback en kunnen eerder ingevulde waarden opnieuw worden getoond.</p></article><aside class="detail-aside"><h3>Gebruikte technieken</h3><div class="tags"><span class="tag">PHP 8</span><span class="tag">MySQL</span><span class="tag">PDO</span><span class="tag">CRUD</span><span class="tag">Prepared statements</span><span class="tag">Session management</span><span class="tag">Scrum</span></div><h3>Links</h3><a href="https://github.com/ROCMondriaanTIN/sd25-project-p04-collectables-kat" target="_blank" rel="noopener">Bekijk broncode op GitHub ↗</a><a href="index.html#projecten">← Terug naar alle projecten</a></aside></div></main><footer class="site-footer"><div class="container footer-inner"><span>© <span data-year>2026</span> Wendell Long · Portfolio Software Developer</span><a href="index.html">Terug naar home ↑</a></div></footer><script src="js/main.js"></script></body></html>
